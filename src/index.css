@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&family=Pinyon+Script&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-script: "Alex Brush", cursive;
+  --font-luxury: "Pinyon Script", cursive;
+  --font-sans: "Montserrat", sans-serif;
+
+  --color-mac-cream: #FFF5F7;
+  --color-mac-peach: #F8BBD0;
+  --color-mac-coral: #E1BEE7;
+  --color-mac-blush: #F48FB1;
+  --color-mac-rose: #F48FB1;
+  --color-mac-dusky: #8D6E63;
+  --color-mac-terracotta: #5D4037;
+  --color-gold-light: #F8BBD0;
+  --color-gold: #c5a880;
+  --color-gold-dark: #5D4037;
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .font-script {
+    font-family: var(--font-script);
+  }
+  .font-luxury {
+    font-family: var(--font-luxury);
+  }
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+  
+  /* Delicate gold text gradient */
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #dfba73 0%, #c5a880 50%, #5d4037 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FFF5F7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #E1BEE7;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #F48FB1;
+  }
+}
+
+/* Base body styles */
+body {
+  font-family: var(--font-sans);
+  background-color: #FFF5F7;
+  background-image: radial-gradient(circle at 50% 50%, #ffffff 0%, #FFF5F7 100%);
+  color: #5D4037;
+  overflow-x: hidden;
+}
+
+/* Soft entry animation for page elements */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}

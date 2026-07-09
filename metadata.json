@@ -1,0 +1,6 @@
+{
+  "name": "Isabella Macedo - Debutante",
+  "description": "Site elegante e responsivo de 15 anos para Isabella Macedo com galeria de fotos, contagem regressiva, confirmação via WhatsApp e lista de presentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
